@@ -1,6 +1,6 @@
 The `config.properties` file is a configuration file that allows users to customize the behavior and settings of the SDXL-DiscordBot. This wiki provides a detailed breakdown of each section in the file.
 
-## Sections:
+## config.properties dictionary:
 
 ### 1. [LOCAL_TEXT2IMG]
 
@@ -80,7 +80,7 @@ When setting up your workflow, make sure the output images have the prefix "fina
 - Choose the "API Format" option. This will save your workflow as a JSON file, which is essential for the next steps.
 
 ### Step 4: Upload to the Bot's Directory
-Take the JSON file you just saved and upload it to the `ComfyUI workflows` folder designated for the bot.
+Take the JSON file you just saved and upload it to the `comfyUI-workflows` folder designated for the bot.
 
 ### Step 5: Modify the Properties File (CONFIG Location)
 Open the bot's properties file. You'll need to update the CONFIG location to point to the new workflow JSON you've just uploaded.
