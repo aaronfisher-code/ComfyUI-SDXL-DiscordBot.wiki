@@ -1,5 +1,3 @@
-# Advanced config with `config.properties`
-
 The `config.properties` file is a configuration file that allows users to customize the behavior and settings of the SDXL-DiscordBot. This wiki provides a detailed breakdown of each section in the file.
 
 ## Sections:
