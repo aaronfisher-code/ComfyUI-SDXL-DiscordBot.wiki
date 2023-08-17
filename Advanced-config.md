@@ -64,4 +64,37 @@ This section is for configurations related to image upscaling when using the Sta
 
 ---
 
-Users can modify the values in this file to tailor the bot's behavior to their specific needs. Always ensure to save the file after making any changes and restart the bot to apply the new configurations.
+## Installing Custom ComfyUI Workflows
+
+If you're looking to customize SDXL-DiscordBot further with your own ComfyUI workflows, you're at the right place. Follow this step-by-step guide to seamlessly integrate custom workflows:
+
+### Step 1: Create Your Workflow
+Begin by designing your desired workflow in ComfyUI. Ensure you have a clear vision of what you want to achieve with this custom workflow.
+
+### Step 2: Naming Convention
+When setting up your workflow, make sure the output images have the prefix "final_output". This ensures the bot can recognize and process these images correctly.
+
+### Step 3: Save in API Format
+- Navigate to the developer options within ComfyUI.
+- Look for the option to save your workflow.
+- Choose the "API Format" option. This will save your workflow as a JSON file, which is essential for the next steps.
+
+### Step 4: Upload to the Bot's Directory
+Take the JSON file you just saved and upload it to the `ComfyUI workflows` folder designated for the bot.
+
+### Step 5: Modify the Properties File (CONFIG Location)
+Open the bot's properties file. You'll need to update the CONFIG location to point to the new workflow JSON you've just uploaded.
+
+### Step 6: Identify Essential Nodes
+In the same properties file:
+- Identify and specify the Prompt nodes.
+- Specify the Negative Prompt nodes.
+- Point out the Random Seed nodes.
+- Finally, identify the File Input nodes.
+
+This step ensures the bot knows where to pull specific data from within your custom workflow.
+
+### Step 7: Restart and Enjoy
+Once all the above steps are completed, restart the bot. Post-restart, your custom ComfyUI workflow should be integrated and operational.
+
+---
